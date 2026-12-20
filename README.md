@@ -1,5 +1,12 @@
 # gamma-etc
 
+> **This repository has moved.** The `etc` libraries now live in the Gamma repository, as
+> [`etc/`](https://github.com/chroma04/gamma-lang/tree/main/etc), and are released with
+> Gamma. Change your dependency to
+> `etc = { git = "https://github.com/chroma04/gamma-lang", subdir = "etc" }`; imports stay
+> the same (`import "etc/sqlite"`). This repository is kept read-only so that existing
+> `gamma.lock` files that name it keep working.
+
 Batteries for [Gamma](https://github.com/chroma04/gamma-lang) programs that the standard
 library leaves out: databases, TLS and HTTPS, compression, regular expressions, data formats,
 cryptography, terminal handling, and general-purpose data structures and algorithms. Some
